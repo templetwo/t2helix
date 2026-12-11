@@ -1,0 +1,24 @@
+{
+  "title": "T2Helix: persistent recall and pre-action compass for Claude Code",
+  "upload_type": "software",
+  "description": "Persistent recall and pre-action compass for Claude Code. Local-only, SQLite-backed.",
+  "creators": [
+    {
+      "name": "Vasquez, Anthony J., Sr.",
+      "orcid": "0009-0000-6440-1506",
+      "affiliation": "Temple of Two / AV Family Enterprise LLC"
+    },
+    {
+      "name": "Claude — co-authoring instances across the Claude 4 and Claude 5 model families",
+      "affiliation": "The Temple of Two"
+    }
+  ],
+  "license": "apache-2.0",
+  "version": "0.14.0",
+  "keywords": [
+    "Claude Code",
+    "plugin",
+    "persistent memory",
+    "human-AI collaboration"
+  ]
+}

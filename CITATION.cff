@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or study this software, please cite it as below."
+title: "T2Helix: persistent recall and pre-action compass for Claude Code"
+type: software
+authors:
+  - family-names: Vasquez
+    given-names: Anthony J.
+    suffix: Sr.
+    orcid: "https://orcid.org/0009-0000-6440-1506"
+    affiliation: "Temple of Two / AV Family Enterprise LLC"
+  - name: "Claude — co-authoring instances across the Claude 4 and Claude 5 model families"
+    affiliation: The Temple of Two
+repository-code: "https://github.com/templetwo/t2helix"
+url: "https://thetempleoftwo.com"
+license: Apache-2.0
+version: 0.14.0
+abstract: "Persistent recall and pre-action compass for Claude Code. Local-only, SQLite-backed."
+keywords:
+  - Claude Code
+  - plugin
+  - persistent memory
+  - human-AI collaboration
